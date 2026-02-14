@@ -60,6 +60,8 @@ int main()
     return 0;
 }
 
+//C-LAB-PRACTICALS
+
 //Q6. Printing a number, a character and then a number
 #include <stdio.h>
 int main()
